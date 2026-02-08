@@ -128,7 +128,7 @@ export default function Navigation() {
             className="flex items-center gap-2 relative group"
           >
             <Image
-              src="/icons/iedar.svg"
+              src="/images/iedarLogo.png"
               alt="IEDAR Logo"
               width={200}
               height={70}
@@ -320,7 +320,7 @@ export default function Navigation() {
         {/* Mobile Menu Header */}
         <div className="flex items-center justify-between p-6 border-b border-secondary/20">
           <Image
-            src="/icons/iedar.svg"
+            src="/images/iedarLogo.png"
             alt="IEDAR Logo"
             width={150}
             height={50}
