@@ -128,7 +128,7 @@ export default function Navigation() {
             className="flex items-center gap-2 relative group"
           >
             <Image
-              src="/images/Iedar.png"
+              src="/images/iedar2.png"
               alt="IEDAR Logo"
               width={240}
               height={80}
