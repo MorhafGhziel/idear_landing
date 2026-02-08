@@ -117,7 +117,7 @@ export default function Navigation() {
         />
       )}
 
-      <div className="container mx-auto px-6 py-3 relative">
+      <div className="container mx-auto px-6 py-1 relative">
         <div className="flex items-center justify-between flex-row-reverse">
           {/* Logo */}
           <motion.a
@@ -128,11 +128,11 @@ export default function Navigation() {
             className="flex items-center gap-2 relative group"
           >
             <Image
-              src="/images/iedarLogo.png"
+              src="/images/Iedar.png"
               alt="IEDAR Logo"
-              width={200}
-              height={70}
-              className="h-11 md:h-14 w-auto object-contain relative z-10 transition-all duration-300 group-hover:brightness-110"
+              width={240}
+              height={80}
+              className="h-14 md:h-16 w-auto object-contain relative z-10 transition-all duration-300 group-hover:brightness-110"
               priority
             />
             {/* Logo glow effect */}
@@ -320,11 +320,11 @@ export default function Navigation() {
         {/* Mobile Menu Header */}
         <div className="flex items-center justify-between p-6 border-b border-secondary/20">
           <Image
-            src="/images/iedarLogo.png"
+            src="/images/Iedar.png"
             alt="IEDAR Logo"
-            width={150}
-            height={50}
-            className="h-10 w-auto object-contain"
+            width={180}
+            height={60}
+            className="h-12 w-auto object-contain"
           />
           <button
             onClick={() => setIsMobileMenuOpen(false)}
