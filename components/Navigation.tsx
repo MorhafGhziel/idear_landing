@@ -102,7 +102,7 @@ export default function Navigation() {
         "fixed top-0 left-0 right-0 z-100 transition-all duration-500",
         scrolled
           ? "bg-primary/95 backdrop-blur-2xl border-b border-secondary/20 shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
-          : "bg-transparent border-b border-white/5"
+          : "bg-transparent border-b border-[#e7e0ce]/5"
       )}
       style={{
         backdropFilter: scrolled ? "blur(24px) saturate(180%)" : "none",
@@ -145,8 +145,8 @@ export default function Navigation() {
             className="md:hidden flex flex-col gap-1.5 p-2 rounded-lg transition-all duration-300 group"
             style={{
               background: scrolled
-                ? "rgba(255, 255, 255, 0.05)"
-                : "rgba(255, 255, 255, 0.1)",
+                ? "rgba(231, 224, 206, 0.05)"
+                : "rgba(231, 224, 206, 0.1)",
             }}
             aria-label="Toggle menu"
           >
@@ -159,7 +159,7 @@ export default function Navigation() {
               className="w-6 h-0.5 rounded-full origin-center"
               style={{
                 background: "var(--gradient-gold)",
-                boxShadow: "0 2px 8px rgba(255, 255, 255, 0.2)",
+                boxShadow: "0 2px 8px rgba(231, 224, 206, 0.2)",
               }}
             />
             <motion.span
@@ -168,7 +168,7 @@ export default function Navigation() {
               className="w-6 h-0.5 rounded-full"
               style={{
                 background: "var(--gradient-gold)",
-                boxShadow: "0 2px 8px rgba(255, 255, 255, 0.2)",
+                boxShadow: "0 2px 8px rgba(231, 224, 206, 0.2)",
               }}
             />
             <motion.span
@@ -180,7 +180,7 @@ export default function Navigation() {
               className="w-6 h-0.5 rounded-full origin-center"
               style={{
                 background: "var(--gradient-gold)",
-                boxShadow: "0 2px 8px rgba(255, 255, 255, 0.2)",
+                boxShadow: "0 2px 8px rgba(231, 224, 206, 0.2)",
               }}
             />
           </button>
@@ -209,7 +209,7 @@ export default function Navigation() {
                       ? "text-primary"
                       : scrolled
                       ? "text-neutral-200 hover:text-secondary-light"
-                      : "text-white/90 hover:text-secondary-light"
+                      : "text-[#e7e0ce]/90 hover:text-secondary-light"
                   )}
                 >
                   {/* Active background */}
@@ -219,7 +219,7 @@ export default function Navigation() {
                       className="absolute inset-0 rounded-lg"
                       style={{
                         background: "var(--gradient-gold)",
-                        boxShadow: "0 4px 24px rgba(255, 255, 255, 0.25)",
+                        boxShadow: "0 4px 24px rgba(231, 224, 206, 0.25)",
                       }}
                       transition={{
                         type: "spring",
@@ -234,7 +234,7 @@ export default function Navigation() {
                     <motion.div
                       className="absolute inset-0 rounded-lg bg-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                       style={{
-                        boxShadow: "inset 0 0 20px rgba(255, 255, 255, 0.08)",
+                        boxShadow: "inset 0 0 20px rgba(231, 224, 206, 0.08)",
                       }}
                     />
                   )}
@@ -260,7 +260,7 @@ export default function Navigation() {
                     initial={false}
                   >
                     <motion.div
-                      className="absolute inset-0 bg-linear-to-r from-transparent via-white/10 to-transparent"
+                      className="absolute inset-0 bg-linear-to-r from-transparent via-[#e7e0ce]/10 to-transparent"
                       initial={{ x: "-100%" }}
                       whileHover={{ x: "100%" }}
                       transition={{ duration: 0.6 }}
@@ -309,8 +309,8 @@ export default function Navigation() {
         className="fixed top-0 right-0 h-screen w-80 max-w-[85vw] z-9999 md:hidden overflow-y-auto"
         style={{
           background:
-            "linear-gradient(180deg, rgba(15, 15, 15, 0.99) 0%, rgba(26, 22, 22, 0.99) 100%)",
-          borderLeft: "1px solid rgba(255, 255, 255, 0.15)",
+            "linear-gradient(180deg, rgba(15, 21, 19, 0.99) 0%, rgba(24, 43, 47, 0.99) 100%)",
+          borderLeft: "1px solid rgba(231, 224, 206, 0.15)",
           boxShadow: "-8px 0 32px rgba(0, 0, 0, 0.8)",
           top: 0,
           right: 0,
@@ -368,15 +368,15 @@ export default function Navigation() {
                   "w-full text-right px-6 py-4 rounded-xl font-semibold transition-all duration-300 relative overflow-hidden group",
                   isActive
                     ? "text-primary"
-                    : "text-white/80 hover:text-secondary-light"
+                    : "text-[#e7e0ce]/80 hover:text-secondary-light"
                 )}
                 style={{
                   background: isActive
                     ? "var(--gradient-gold)"
-                    : "rgba(255, 255, 255, 0.05)",
+                    : "rgba(231, 224, 206, 0.05)",
                   border: isActive
                     ? "none"
-                    : "1px solid rgba(255, 255, 255, 0.08)",
+                    : "1px solid rgba(231, 224, 206, 0.08)",
                 }}
               >
                 {/* Active indicator */}
@@ -385,7 +385,7 @@ export default function Navigation() {
                     layoutId="mobileActiveIndicator"
                     className="absolute inset-0 rounded-xl"
                     style={{
-                      boxShadow: "0 4px 24px rgba(255, 255, 255, 0.25)",
+                      boxShadow: "0 4px 24px rgba(231, 224, 206, 0.25)",
                     }}
                     transition={{
                       type: "spring",
@@ -432,7 +432,7 @@ export default function Navigation() {
                 "linear-gradient(to right, transparent, var(--secondary), transparent)",
             }}
           />
-          <p className="text-xs text-white/50 text-center">© 2025 IEDAR</p>
+          <p className="text-xs text-[#e7e0ce]/50 text-center">© 2025 IEDAR</p>
         </div>
       </motion.div>
     </motion.nav>

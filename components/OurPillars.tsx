@@ -21,28 +21,28 @@ const PILLARS: Pillar[] = [
     desc: "نبدع تصاميم معمارية فريدة تجمع بين الجمال والوظيفية، مع الاهتمام بكل تفصيلة لتحقيق رؤية عملائنا وتجاوز توقعاتهم",
     image: "/images/black1.jpg",
     stats: { value: "500+", label: "تصميم متميز" },
-    color: "#FFFFFF",
+    color: "#f0ebe0",
   },
   {
     title: "التطوير المعماري",
     desc: "نطور مشاريع معمارية متكاملة من المفهوم إلى التنفيذ، باستخدام أحدث التقنيات والمواد لتحويل الأفكار إلى واقع ملموس",
     image: "/images/black2.jpg",
     stats: { value: "200+", label: "مشروع مطور" },
-    color: "#F5F5F5",
+    color: "#e7e0ce",
   },
   {
     title: "التطوير الحضري",
     desc: "نساهم في تطوير المجتمعات والمناطق الحضرية من خلال تصميم فضاءات متكاملة تعزز جودة الحياة وتنمي الانتماء المجتمعي",
     image: "/images/black3.jpg",
     stats: { value: "50+", label: "مشروع حضري" },
-    color: "#E5E5E5",
+    color: "#d4cdb8",
   },
   {
     title: "التطوير المستدام",
     desc: "نلتزم بممارسات البناء المستدام والتصميم الأخضر، لخلق بيئات صحية تحافظ على الموارد وتحترم الطبيعة",
     image: "/images/black4.jpg",
     stats: { value: "95%", label: "كفاءة طاقة" },
-    color: "#808080",
+    color: "#a89880",
   },
 ];
 
@@ -142,15 +142,14 @@ export default function OurPillars() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "linear-gradient(180deg, #0f1513 0%, #182b2f 50%, #0f1513 100%)",
       }}
     >
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
           animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.08, 0.15, 0.08],
+            opacity: [0.03, 0.06, 0.03],
           }}
           transition={{
             duration: 18,
@@ -160,7 +159,7 @@ export default function OurPillars() {
           className="absolute top-1/4 right-1/4 w-[500px] h-[500px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.03) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -203,7 +202,7 @@ export default function OurPillars() {
               className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6"
               style={{
                 background:
-                  "linear-gradient(135deg, #FFFFFF 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
+                  "linear-gradient(135deg, #f0ebe0 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -228,7 +227,7 @@ export default function OurPillars() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.25)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.25)",
                 }}
               />
               <div className="w-2 h-2 bg-secondary rotate-45" />
@@ -236,7 +235,7 @@ export default function OurPillars() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.25)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.25)",
                 }}
               />
             </motion.div>
@@ -245,7 +244,7 @@ export default function OurPillars() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="text-base md:text-lg text-white/70 max-w-3xl mx-auto leading-relaxed"
+              className="text-base md:text-lg text-[#e7e0ce]/70 max-w-3xl mx-auto leading-relaxed"
             >
               الأسس التي نبني عليها نجاحنا ونقدم من خلالها خدماتنا المتميزة
             </motion.p>
@@ -270,15 +269,15 @@ export default function OurPillars() {
                     background:
                       activePillar === i
                         ? "var(--gradient-gold)"
-                        : "rgba(255, 255, 255, 0.05)",
-                    color: activePillar === i ? "#0F0F0F" : "#FFFFFF",
+                        : "rgba(231, 224, 206, 0.05)",
+                    color: activePillar === i ? "#0f1513" : "#e7e0ce",
                     border:
                       activePillar === i
                         ? "1px solid transparent"
-                        : "1px solid rgba(255, 255, 255, 0.15)",
+                        : "1px solid rgba(231, 224, 206, 0.15)",
                     boxShadow:
                       activePillar === i
-                        ? "0 8px 32px rgba(255, 255, 255, 0.25)"
+                        ? "0 8px 32px rgba(231, 224, 206, 0.25)"
                         : "none",
                   }}
                 >
@@ -291,7 +290,7 @@ export default function OurPillars() {
               <div
                 className="relative h-1 rounded-full overflow-hidden"
                 style={{
-                  background: "rgba(255, 255, 255, 0.1)",
+                  background: "rgba(231, 224, 206, 0.1)",
                 }}
               >
                 {!isPaused && isInView && (
@@ -308,7 +307,7 @@ export default function OurPillars() {
                     }}
                     style={{
                       background: "var(--gradient-gold)",
-                      boxShadow: "0 0 20px rgba(255, 255, 255, 0.4)",
+                      boxShadow: "0 0 20px rgba(231, 224, 206, 0.4)",
                     }}
                   />
                 )}
@@ -358,7 +357,7 @@ export default function OurPillars() {
                 />
               </div>
 
-              <p className="text-base md:text-lg text-white/80 leading-relaxed">
+              <p className="text-base md:text-lg text-[#e7e0ce]/80 leading-relaxed">
                 {currentPillar.desc}
               </p>
             </motion.div>
@@ -379,7 +378,7 @@ export default function OurPillars() {
                 className="relative rounded-2xl overflow-hidden group w-full min-h-[250px] lg:min-h-[400px] aspect-4/3"
                 style={{
                   boxShadow:
-                    "0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.2)",
+                    "0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(231, 224, 206, 0.2)",
                 }}
               >
                 <Image
@@ -394,7 +393,7 @@ export default function OurPillars() {
                 <div
                   className="absolute inset-0 opacity-50 group-hover:opacity-30 transition-opacity duration-700"
                   style={{
-                    background: `linear-gradient(135deg, ${currentPillar.color}40 0%, rgba(15, 15, 15, 0.7) 100%)`,
+                    background: `linear-gradient(135deg, ${currentPillar.color}40 0%, rgba(15, 21, 19, 0.7) 100%)`,
                   }}
                 />
               </motion.div>

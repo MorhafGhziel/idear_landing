@@ -1,50 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  /* Core Brand Colors - Rich & Sophisticated */
-  --background: #0F0F0F;
-  --foreground: #EDEDED;
-  
-  /* Primary Palette - Deep Charcoals & Blacks */
-  --primary: #0F0F0F;
-  --primary-light: #1F1F1F;
-  --primary-dark: #000000;
-  
-  /* Secondary Palette - White & Gray */
-  --secondary: #FFFFFF;
-  --secondary-light: #F5F5F5;
-  --secondary-dark: #E5E5E5;
-  --secondary-accent: #CCCCCC;
-  
+  /* Core Brand Colors */
+  --background: #0f1513;
+  --foreground: #e7e0ce;
+
+  /* Primary Palette */
+  --primary: #0f1513;
+  --primary-light: #182b2f;
+  --primary-dark: #0a0f0d;
+
+  /* Secondary Palette - Warm Cream (#e7e0ce) */
+  --secondary: #e7e0ce;
+  --secondary-light: #f0ebe0;
+  --secondary-dark: #d4cdb8;
+  --secondary-accent: #c4bda8;
+
   /* Accent Colors */
-  --accent-bronze: #808080;
-  --accent-cream: #2A2A2A;
-  --accent-sand: #1F1F1F;
-  --accent-copper: #666666;
-  
+  --accent-bronze: #a89880;
+  --accent-cream: #182b2f;
+  --accent-sand: #182b2f;
+  --accent-copper: #8a7e68;
+
   /* Neutral Tones */
-  --neutral-50: #FAFAF9;
-  --neutral-100: #F5F5F4;
-  --neutral-200: #E7E5E4;
-  --neutral-300: #D6D3D1;
-  --neutral-400: #A8A29E;
-  --neutral-500: #78716C;
-  --neutral-600: #57534E;
-  --neutral-700: #44403C;
-  --neutral-800: #292524;
-  --neutral-900: #1C1917;
-  
+  --neutral-50: #f0ebe0;
+  --neutral-100: #e7e0ce;
+  --neutral-200: #d4cdb8;
+  --neutral-300: #c4bda8;
+  --neutral-400: #a89880;
+  --neutral-500: #8a7e68;
+  --neutral-600: #182b2f;
+  --neutral-700: #182b2f;
+  --neutral-800: #0f1513;
+  --neutral-900: #0f1513;
+
   /* Gradients */
-  --gradient-gold: linear-gradient(135deg, #FFFFFF 0%, #E5E5E5 50%, #CCCCCC 100%);
-  --gradient-dark: linear-gradient(135deg, #0F0F0F 0%, #1F1F1F 100%);
-  --gradient-bronze: linear-gradient(135deg, #808080 0%, #666666 100%);
-  
+  --gradient-gold: linear-gradient(135deg, #f0ebe0 0%, #e7e0ce 50%, #d4cdb8 100%);
+  --gradient-dark: linear-gradient(135deg, #0f1513 0%, #182b2f 100%);
+  --gradient-bronze: linear-gradient(135deg, #a89880 0%, #8a7e68 100%);
+
   /* Shadows */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
   --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
   --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.24);
-  --shadow-gold: 0 8px 32px rgba(255, 255, 255, 0.15);
+  --shadow-gold: 0 8px 32px rgba(231, 224, 206, 0.15);
 }
 
 @theme inline {
@@ -78,10 +78,10 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0F0F0F;
-    --foreground: #F5F5F4;
-    --accent-cream: #2A2824;
-    --accent-sand: #1F1F1F;
+    --background: #0f1513;
+    --foreground: #e7e0ce;
+    --accent-cream: #182b2f;
+    --accent-sand: #182b2f;
   }
 }
 
@@ -110,12 +110,12 @@ body {
   background: linear-gradient(180deg, var(--secondary) 0%, var(--secondary-dark) 100%);
   border-radius: 10px;
   border: 3px solid var(--neutral-900);
-  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 0 6px rgba(231, 224, 206, 0.2);
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, var(--secondary-light) 0%, var(--secondary) 100%);
-  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.3);
+  box-shadow: inset 0 0 8px rgba(231, 224, 206, 0.3);
 }
 
 /* Firefox Scrollbar */

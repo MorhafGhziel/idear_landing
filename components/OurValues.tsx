@@ -12,37 +12,37 @@ export default function OurValues() {
       title: "الأصالة",
       desc: "نحتفي بالهوية السعودية ونعكس تراثنا في كل تصميم نبدعه",
       icon: "🏛️",
-      gradient: "from-[#FFFFFF] to-[#CCCCCC]",
+      gradient: "from-[#f0ebe0] to-[#d4cdb8]",
     },
     {
       title: "الابتكار",
       desc: "نستشرف المستقبل بحلول معمارية رائدة تواكب العصر",
       icon: "💡",
-      gradient: "from-[#E5E5E5] to-[#FFFFFF]",
+      gradient: "from-[#e7e0ce] to-[#f0ebe0]",
     },
     {
       title: "الاستدامة",
       desc: "نلتزم بحماية البيئة وبناء مستقبل أخضر للأجيال القادمة",
       icon: "🌱",
-      gradient: "from-[#808080] to-[#666666]",
+      gradient: "from-[#a89880] to-[#8a7e68]",
     },
     {
       title: "التميز",
       desc: "نسعى للكمال في كل تفصيلة ونقدم أعلى معايير الجودة",
       icon: "⭐",
-      gradient: "from-[#F5F5F5] to-[#FFFFFF]",
+      gradient: "from-[#f0ebe0] to-[#e7e0ce]",
     },
     {
       title: "الانتماء",
       desc: "نخلق فضاءات تعزز الروابط الإنسانية وتحتضن المجتمع",
       icon: "🤝",
-      gradient: "from-[#FFFFFF] to-[#808080]",
+      gradient: "from-[#e7e0ce] to-[#a89880]",
     },
     {
       title: "الإلهام",
       desc: "نصمم بيئات تحفز الإبداع وتلهم العقول والقلوب",
       icon: "✨",
-      gradient: "from-[#E5E5E5] to-[#CCCCCC]",
+      gradient: "from-[#d4cdb8] to-[#e7e0ce]",
     },
   ];
 
@@ -52,8 +52,7 @@ export default function OurValues() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "linear-gradient(180deg, #132225 0%, #0f1513 100%)",
       }}
     >
       {/* Decorative Background */}
@@ -61,7 +60,7 @@ export default function OurValues() {
         <motion.div
           animate={{
             scale: [1, 1.3, 1],
-            opacity: [0.06, 0.12, 0.06],
+            opacity: [0.02, 0.05, 0.02],
             x: [0, 50, 0],
           }}
           transition={{
@@ -72,13 +71,13 @@ export default function OurValues() {
           className="absolute top-20 right-1/4 w-[500px] h-[500px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.04) 0%, transparent 70%)",
           }}
         />
         <motion.div
           animate={{
             scale: [1, 1.4, 1],
-            opacity: [0.05, 0.1, 0.05],
+            opacity: [0.02, 0.04, 0.02],
             x: [0, -60, 0],
           }}
           transition={{
@@ -90,7 +89,7 @@ export default function OurValues() {
           className="absolute bottom-20 left-1/4 w-[600px] h-[600px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.03) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -130,7 +129,7 @@ export default function OurValues() {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white"
+              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-[#e7e0ce]"
             >
               قيمنا
             </motion.h2>
@@ -149,7 +148,7 @@ export default function OurValues() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.2)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.2)",
                 }}
               />
               <div className="w-2 h-2 bg-secondary rotate-45" />
@@ -157,7 +156,7 @@ export default function OurValues() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.2)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.2)",
                 }}
               />
             </motion.div>
@@ -166,7 +165,7 @@ export default function OurValues() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="text-base md:text-lg text-white/70 max-w-3xl mx-auto leading-relaxed"
+              className="text-base md:text-lg text-[#e7e0ce]/70 max-w-3xl mx-auto leading-relaxed"
             >
               القيم التي نؤمن بها وتوجه عملنا في كل تصميم نبدعه
             </motion.p>
@@ -196,10 +195,10 @@ export default function OurValues() {
                   className="relative rounded-2xl p-6 h-full overflow-hidden"
                   style={{
                     background:
-                      "linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%)",
-                    border: "1px solid rgba(255, 255, 255, 0.15)",
+                      "linear-gradient(135deg, rgba(231, 224, 206, 0.08) 0%, rgba(231, 224, 206, 0.03) 100%)",
+                    border: "1px solid rgba(231, 224, 206, 0.15)",
                     boxShadow:
-                      "0 10px 40px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.08)",
+                      "0 10px 40px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(231, 224, 206, 0.08)",
                   }}
                 >
                   <motion.div
@@ -207,21 +206,21 @@ export default function OurValues() {
                     transition={{ duration: 0.3 }}
                     className="mb-4 inline-flex items-center justify-center w-12 h-12 rounded-lg relative"
                     style={{
-                      border: "2px solid rgba(255, 255, 255, 0.3)",
+                      border: "2px solid rgba(231, 224, 206, 0.3)",
                     }}
                   >
                     <div
                       className="absolute inset-2 rounded-sm flex items-center justify-center"
                       style={{
                         background:
-                          "linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%)",
-                        border: "1px solid rgba(255, 255, 255, 0.2)",
+                          "linear-gradient(135deg, rgba(231, 224, 206, 0.2) 0%, rgba(231, 224, 206, 0.05) 100%)",
+                        border: "1px solid rgba(231, 224, 206, 0.2)",
                       }}
                     >
                       <span
                         className="text-xl font-bold"
                         style={{
-                          color: "rgba(255, 255, 255, 0.95)",
+                          color: "rgba(231, 224, 206, 0.95)",
                           fontFamily: "var(--font-arabic), Arial, sans-serif",
                         }}
                       >
@@ -245,7 +244,7 @@ export default function OurValues() {
                     {value.title}
                   </h3>
 
-                  <p className="text-base text-white/80 leading-relaxed transition-all duration-300 group-hover:text-white/90">
+                  <p className="text-base text-[#e7e0ce]/80 leading-relaxed transition-all duration-300 group-hover:text-[#e7e0ce]/90">
                     {value.desc}
                   </p>
 

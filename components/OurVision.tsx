@@ -32,8 +32,7 @@ export default function OurVision() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "linear-gradient(180deg, #0f1513 0%, #132225 100%)",
       }}
     >
       <motion.div style={{ y }} className="absolute inset-0 z-0 opacity-5">
@@ -47,7 +46,7 @@ export default function OurVision() {
         <motion.div
           animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.1, 0.2, 0.1],
+            opacity: [0.03, 0.06, 0.03],
           }}
           transition={{
             duration: 16,
@@ -57,7 +56,7 @@ export default function OurVision() {
           className="absolute top-1/4 left-1/4 w-[500px] h-[500px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.04) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -103,7 +102,7 @@ export default function OurVision() {
                 style={{
                   scale: imageScale,
                   boxShadow:
-                    "0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.15)",
+                    "0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(231, 224, 206, 0.15)",
                 }}
                 className="relative rounded-2xl overflow-hidden group"
               >
@@ -119,7 +118,7 @@ export default function OurVision() {
                   className="absolute inset-0 opacity-60 group-hover:opacity-40 transition-opacity duration-700"
                   style={{
                     background:
-                      "linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(15, 15, 15, 0.6) 100%)",
+                      "linear-gradient(135deg, rgba(231, 224, 206, 0.2) 0%, rgba(15, 21, 19, 0.6) 100%)",
                   }}
                 />
               </motion.div>
@@ -133,7 +132,7 @@ export default function OurVision() {
                 }}
                 className="absolute -top-6 -right-6 w-20 h-20 border-2 border-secondary/30 rounded-full"
                 style={{
-                  boxShadow: "inset 0 0 20px rgba(255, 255, 255, 0.15)",
+                  boxShadow: "inset 0 0 20px rgba(231, 224, 206, 0.15)",
                 }}
               />
             </div>
@@ -150,7 +149,7 @@ export default function OurVision() {
                 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4"
                 style={{
                   background:
-                    "linear-gradient(135deg, #FFFFFF 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
+                    "linear-gradient(135deg, #f0ebe0 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -175,7 +174,7 @@ export default function OurVision() {
                   className="h-0.5 w-24 rounded-full"
                   style={{
                     background: "var(--gradient-gold)",
-                    boxShadow: "0 4px 16px rgba(255, 255, 255, 0.25)",
+                    boxShadow: "0 4px 16px rgba(231, 224, 206, 0.25)",
                   }}
                 />
                 <div className="w-2 h-2 bg-secondary rotate-45" />
@@ -189,12 +188,12 @@ export default function OurVision() {
               className="relative rounded-xl p-6"
               style={{
                 background:
-                  "linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.04) 100%)",
-                border: "1px solid rgba(255, 255, 255, 0.15)",
+                  "linear-gradient(135deg, rgba(231, 224, 206, 0.08) 0%, rgba(231, 224, 206, 0.04) 100%)",
+                border: "1px solid rgba(231, 224, 206, 0.15)",
                 boxShadow: "0 8px 32px rgba(0, 0, 0, 0.3)",
               }}
             >
-              <p className="text-lg md:text-xl leading-relaxed text-white font-semibold mb-4">
+              <p className="text-lg md:text-xl leading-relaxed text-[#e7e0ce] font-semibold mb-4">
                 أن نكون الخيار الأول في المملكة لتحويل الأفكار إلى واقع معماري
                 ملهم
               </p>
@@ -213,7 +212,7 @@ export default function OurVision() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="text-base md:text-lg leading-relaxed text-white/80"
+              className="text-base md:text-lg leading-relaxed text-[#e7e0ce]/80"
             >
               نطمح لريادة قطاع التصميم المعماري في المملكة من خلال ابتكار فضاءات
               حية تعكس الهوية السعودية وتلبي تطلعات رؤية 2030.
@@ -236,7 +235,7 @@ export default function OurVision() {
                       className="w-3 h-3 rounded-sm"
                       style={{
                         background: "var(--gradient-gold)",
-                        boxShadow: "0 4px 12px rgba(255, 255, 255, 0.25)",
+                        boxShadow: "0 4px 12px rgba(231, 224, 206, 0.25)",
                       }}
                     />
                   </div>
@@ -246,11 +245,11 @@ export default function OurVision() {
                       className="relative inline-block rounded-lg px-3 py-2 transition-all duration-300"
                       style={{
                         background:
-                          "linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%)",
-                        border: "1px solid rgba(255, 255, 255, 0.12)",
+                          "linear-gradient(135deg, rgba(231, 224, 206, 0.06) 0%, rgba(231, 224, 206, 0.02) 100%)",
+                        border: "1px solid rgba(231, 224, 206, 0.12)",
                       }}
                     >
-                      <p className="text-white/90 font-medium text-base">
+                      <p className="text-[#e7e0ce]/90 font-medium text-base">
                         {item}
                       </p>
                     </div>

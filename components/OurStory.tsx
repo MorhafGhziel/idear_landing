@@ -18,15 +18,14 @@ export default function OurStory() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "#0f1513",
       }}
     >
       {/* Decorative Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
           animate={{
-            opacity: [0.4, 0.6, 0.4],
+            opacity: [0.08, 0.12, 0.08],
             scale: [1, 1.1, 1],
           }}
           transition={{
@@ -37,12 +36,12 @@ export default function OurStory() {
           className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.04) 0%, transparent 70%)",
           }}
         />
         <motion.div
           animate={{
-            opacity: [0.3, 0.5, 0.3],
+            opacity: [0.06, 0.1, 0.06],
             scale: [1, 1.2, 1],
           }}
           transition={{
@@ -54,7 +53,7 @@ export default function OurStory() {
           className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.03) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -101,7 +100,7 @@ export default function OurStory() {
               className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-none"
               style={{
                 background:
-                  "linear-gradient(135deg, #FFFFFF 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
+                  "linear-gradient(135deg, #f0ebe0 0%, var(--secondary-light) 50%, var(--secondary) 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -120,7 +119,7 @@ export default function OurStory() {
                 className="h-0.5 w-24 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.25)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.25)",
                 }}
               />
               <div className="w-2 h-2 bg-secondary rotate-45" />
@@ -145,10 +144,10 @@ export default function OurStory() {
               className="relative rounded-2xl p-8 md:p-10 overflow-hidden group"
               style={{
                 background:
-                  "linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%)",
-                border: "1px solid rgba(255, 255, 255, 0.15)",
+                  "linear-gradient(135deg, rgba(231, 224, 206, 0.05) 0%, rgba(231, 224, 206, 0.02) 100%)",
+                border: "1px solid rgba(231, 224, 206, 0.15)",
                 boxShadow:
-                  "0 20px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1)",
+                  "0 20px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(231, 224, 206, 0.1)",
               }}
             >
               {/* Corner Accents */}
@@ -196,7 +195,7 @@ export default function OurStory() {
                   </div>
                 </motion.div>
 
-                <p className="text-xl md:text-2xl lg:text-3xl leading-relaxed text-white/95 font-light mb-6 text-pretty">
+                <p className="text-xl md:text-2xl lg:text-3xl leading-relaxed text-[#e7e0ce]/95 font-light mb-6 text-pretty">
                   لأننا في{" "}
                   <span
                     className="font-bold relative inline-block px-1"
@@ -249,7 +248,7 @@ export default function OurStory() {
               }}
               className="absolute -top-6 -right-6 w-16 h-16 border border-secondary/30 rounded-xl pointer-events-none"
               style={{
-                boxShadow: "inset 0 0 20px rgba(255, 255, 255, 0.08)",
+                boxShadow: "inset 0 0 20px rgba(231, 224, 206, 0.08)",
               }}
             />
           </motion.div>

@@ -42,8 +42,7 @@ export default function OurMission() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "linear-gradient(180deg, #0f1513 0%, #132225 100%)",
       }}
     >
       {/* Decorative Background */}
@@ -51,7 +50,7 @@ export default function OurMission() {
         <motion.div
           animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.08, 0.15, 0.08],
+            opacity: [0.03, 0.06, 0.03],
           }}
           transition={{
             duration: 15,
@@ -61,13 +60,13 @@ export default function OurMission() {
           className="absolute top-20 right-1/4 w-[400px] h-[400px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.04) 0%, transparent 70%)",
           }}
         />
         <motion.div
           animate={{
             scale: [1, 1.3, 1],
-            opacity: [0.06, 0.12, 0.06],
+            opacity: [0.02, 0.05, 0.02],
           }}
           transition={{
             duration: 18,
@@ -78,7 +77,7 @@ export default function OurMission() {
           className="absolute bottom-20 left-1/4 w-[500px] h-[500px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.03) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -120,7 +119,7 @@ export default function OurMission() {
               initial={fadeInUp.initial}
               animate={isInView ? fadeInUp.animate : {}}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white"
+              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-[#e7e0ce]"
             >
               رسالتنا
             </motion.h2>
@@ -139,7 +138,7 @@ export default function OurMission() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.2)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.2)",
                 }}
               />
               <div className="w-2 h-2 bg-secondary rotate-45" />
@@ -147,7 +146,7 @@ export default function OurMission() {
                 className="h-0.5 w-16 rounded-full"
                 style={{
                   background: "var(--gradient-gold)",
-                  boxShadow: "0 4px 16px rgba(255, 255, 255, 0.2)",
+                  boxShadow: "0 4px 16px rgba(231, 224, 206, 0.2)",
                 }}
               />
             </motion.div>
@@ -163,13 +162,13 @@ export default function OurMission() {
                 className="relative inline-block rounded-2xl p-8 md:p-10 max-w-4xl overflow-hidden"
                 style={{
                   background:
-                    "linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.04) 100%)",
-                  border: "1px solid rgba(255, 255, 255, 0.12)",
+                    "linear-gradient(135deg, rgba(231, 224, 206, 0.06) 0%, rgba(231, 224, 206, 0.04) 100%)",
+                  border: "1px solid rgba(231, 224, 206, 0.12)",
                   boxShadow:
-                    "0 20px 60px rgba(255, 255, 255, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.05)",
+                    "0 20px 60px rgba(231, 224, 206, 0.08), inset 0 1px 0 rgba(231, 224, 206, 0.05)",
                 }}
               >
-                <p className="text-lg md:text-xl lg:text-2xl leading-relaxed text-white/90 font-light text-pretty">
+                <p className="text-lg md:text-xl lg:text-2xl leading-relaxed text-[#e7e0ce]/90 font-light text-pretty">
                   نسعى لتحويل كل فكرة إلى فضاء حي يلهم الانتماء، حيث نجمع بين{" "}
                   <span
                     className="font-bold"
@@ -270,10 +269,10 @@ export default function OurMission() {
                 className="group relative rounded-2xl p-6 overflow-hidden cursor-pointer"
                 style={{
                   background:
-                    "linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%)",
-                  border: "1px solid rgba(255, 255, 255, 0.15)",
+                    "linear-gradient(135deg, rgba(231, 224, 206, 0.08) 0%, rgba(231, 224, 206, 0.03) 100%)",
+                  border: "1px solid rgba(231, 224, 206, 0.15)",
                   boxShadow:
-                    "0 12px 40px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.08)",
+                    "0 12px 40px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(231, 224, 206, 0.08)",
                 }}
               >
                 {/* Decorative Element */}
@@ -282,21 +281,21 @@ export default function OurMission() {
                   transition={{ duration: 0.3 }}
                   className="mb-4 inline-flex items-center justify-center w-12 h-12 rounded-lg relative"
                   style={{
-                    border: "2px solid rgba(255, 255, 255, 0.3)",
+                    border: "2px solid rgba(231, 224, 206, 0.3)",
                   }}
                 >
                   <div
                     className="absolute inset-2 rounded-sm flex items-center justify-center"
                     style={{
                       background:
-                        "linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%)",
-                      border: "1px solid rgba(255, 255, 255, 0.2)",
+                        "linear-gradient(135deg, rgba(231, 224, 206, 0.2) 0%, rgba(231, 224, 206, 0.05) 100%)",
+                      border: "1px solid rgba(231, 224, 206, 0.2)",
                     }}
                   >
                     <span
                       className="text-xl font-bold"
                       style={{
-                        color: "rgba(255, 255, 255, 0.95)",
+                        color: "rgba(231, 224, 206, 0.95)",
                         fontFamily: "var(--font-arabic), Arial, sans-serif",
                       }}
                     >
@@ -322,7 +321,7 @@ export default function OurMission() {
                   {item.title}
                 </h3>
 
-                <p className="text-base text-white/80 leading-relaxed transition-all duration-300 group-hover:translate-x-1">
+                <p className="text-base text-[#e7e0ce]/80 leading-relaxed transition-all duration-300 group-hover:translate-x-1">
                   {item.desc}
                 </p>
 

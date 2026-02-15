@@ -70,10 +70,9 @@ const CONTACT_INFO = [
 export default function Footer() {
   return (
     <footer
-      className="relative text-white py-16 overflow-hidden"
+      className="relative text-[#e7e0ce] py-16 overflow-hidden"
       style={{
-        background:
-          "linear-gradient(180deg, #0F0F0F 0%, #1A1616 50%, #0F0F0F 100%)",
+        background: "linear-gradient(180deg, #132225 0%, #0f1513 100%)",
       }}
     >
       <div
@@ -84,11 +83,11 @@ export default function Footer() {
         }}
       />
 
-      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-40">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-15">
         <motion.div
           animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.1, 0.2, 0.1],
+            opacity: [0.03, 0.06, 0.03],
           }}
           transition={{
             duration: 15,
@@ -98,7 +97,7 @@ export default function Footer() {
           className="absolute top-0 left-0 w-[400px] h-[400px] rounded-full blur-3xl"
           style={{
             background:
-              "radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%)",
+              "radial-gradient(circle, rgba(231, 224, 206, 0.04) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -115,18 +114,18 @@ export default function Footer() {
                 className="mb-6"
               >
                 <Image
-                  src="/icons/iedar.svg"
+                  src="/images/iedar2.png"
                   alt="IEDAR Logo"
-                  width={180}
-                  height={60}
-                  className="h-12 md:h-14 w-auto object-contain mb-4"
+                  width={240}
+                  height={80}
+                  className="h-16 md:h-20 w-auto object-contain mb-4"
                 />
 
                 <div
                   className="h-0.5 w-20 rounded-full mb-4"
                   style={{
                     background: "var(--gradient-gold)",
-                    boxShadow: "0 4px 16px rgba(255, 255, 255, 0.2)",
+                    boxShadow: "0 4px 16px rgba(231, 224, 206, 0.2)",
                   }}
                 />
               </motion.div>
@@ -136,7 +135,7 @@ export default function Footer() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.1 }}
-                className="text-white/70 leading-relaxed mb-6 max-w-md text-base"
+                className="text-[#e7e0ce]/70 leading-relaxed mb-6 max-w-md text-base"
               >
                 نحول الأفكار إلى فضاءات حية تلهم الانتماء، جامعين بين الهوية
                 السعودية والابتكار المستدام
@@ -172,8 +171,8 @@ export default function Footer() {
                     className="relative w-10 h-10 rounded-lg flex items-center justify-center group cursor-pointer"
                     style={{
                       background:
-                        "linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.06) 100%)",
-                      border: "1px solid rgba(255, 255, 255, 0.15)",
+                        "linear-gradient(135deg, rgba(231, 224, 206, 0.12) 0%, rgba(231, 224, 206, 0.06) 100%)",
+                      border: "1px solid rgba(231, 224, 206, 0.15)",
                       transition:
                         "background 0.15s ease-out, border-color 0.15s ease-out",
                     }}
@@ -188,7 +187,7 @@ export default function Footer() {
                     <motion.div
                       className="absolute inset-0 rounded-lg opacity-0 group-hover:opacity-100 pointer-events-none"
                       style={{
-                        boxShadow: "0 0 24px rgba(255, 255, 255, 0.25)",
+                        boxShadow: "0 0 24px rgba(231, 224, 206, 0.25)",
                         transition: "opacity 0.15s ease-out",
                       }}
                     />
@@ -230,7 +229,7 @@ export default function Footer() {
                     >
                       <a
                         href={`#${link}`}
-                        className="text-white/60 hover:text-secondary inline-flex items-center gap-2 text-sm group cursor-pointer"
+                        className="text-[#e7e0ce]/60 hover:text-secondary inline-flex items-center gap-2 text-sm group cursor-pointer"
                         style={{ transition: "color 0.15s ease-out" }}
                       >
                         <motion.span
@@ -290,7 +289,7 @@ export default function Footer() {
                         {info.icon}
                       </span>
                       <span
-                        className="text-white/70 group-hover:text-white/90 text-sm"
+                        className="text-[#e7e0ce]/70 group-hover:text-[#e7e0ce]/90 text-sm"
                         style={{
                           transition: "color 0.15s ease-out",
                           direction: info.icon === "📞" ? "ltr" : "rtl",
@@ -316,7 +315,7 @@ export default function Footer() {
               className="h-px w-full"
               style={{
                 background:
-                  "linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent)",
+                  "linear-gradient(to right, transparent, rgba(231, 224, 206, 0.2), transparent)",
               }}
             />
           </motion.div>
@@ -326,7 +325,7 @@ export default function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.6 }}
-            className="flex justify-center items-center text-white/50 text-xs"
+            className="flex justify-center items-center text-[#e7e0ce]/50 text-xs"
           >
             <p className="flex items-center gap-2">
               <span>© 2025 IEDAR</span>
