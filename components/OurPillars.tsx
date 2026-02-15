@@ -142,7 +142,7 @@ export default function OurPillars() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #0f1513 0%, #182b2f 50%, #0f1513 100%)",
+        background: "linear-gradient(180deg, #0f1513 0%, #132225 50%, #0f1513 100%)",
       }}
     >
       <div className="absolute inset-0 overflow-hidden pointer-events-none">

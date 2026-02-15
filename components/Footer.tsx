@@ -91,7 +91,7 @@ export default function Footer() {
     <footer
       className="relative text-[#e7e0ce] py-16 overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #132225 0%, #0f1513 100%)",
+        background: "linear-gradient(180deg, #0f1513 0%, #0f1513 100%)",
       }}
     >
       <div

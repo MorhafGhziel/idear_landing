@@ -52,7 +52,7 @@ export default function OurValues() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #132225 0%, #0f1513 100%)",
+        background: "linear-gradient(180deg, #132225 0%, #0f1513 50%, #0f1513 100%)",
       }}
     >
       {/* Decorative Background */}

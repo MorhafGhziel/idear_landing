@@ -32,7 +32,7 @@ export default function OurVision() {
       ref={ref}
       className="relative py-20 md:py-24 overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #0f1513 0%, #132225 100%)",
+        background: "linear-gradient(180deg, #132225 0%, #132225 100%)",
       }}
     >
       <motion.div style={{ y }} className="absolute inset-0 z-0 opacity-5">
