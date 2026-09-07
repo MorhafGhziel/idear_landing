@@ -1,125 +1,419 @@
 @import "tailwindcss";
 
+/* ==========================================================================
+   IEDAR — Design System
+   A warm-limestone monochrome built for Arabic editorial architecture.
+   Flat surfaces, hairline rules, near-square corners. No gradients on UI,
+   no drop shadows. Depth comes from alternating light and dark rooms.
+   ========================================================================== */
+
 :root {
-  /* Core Brand Colors */
-  --background: #0f1513;
-  --foreground: #e7e0ce;
+  /* --- Surfaces ------------------------------------------------------ */
+  --canvas: #f1eee8; /* page base — warm bone */
+  --sand: #e4ded2; /* tinted band */
+  --clay: #d6cebf; /* deepest light tint */
+  --ink: #131c19; /* the dark room */
 
-  /* Primary Palette */
-  --primary: #0f1513;
-  --primary-light: #182b2f;
-  --primary-dark: #0a0f0d;
+  /* --- Foreground ---------------------------------------------------- */
+  --fg: #131c19;
+  --fg-muted: #59645e;
+  --fg-faint: #656f69;
+  --on-ink: #ece8e0;
+  --on-ink-muted: #98a29d;
+  --on-ink-faint: #7e8882;
 
-  /* Secondary Palette - Warm Cream (#e7e0ce) */
-  --secondary: #e7e0ce;
-  --secondary-light: #f0ebe0;
-  --secondary-dark: #d4cdb8;
-  --secondary-accent: #c4bda8;
+  /* --- Hairlines ----------------------------------------------------- */
+  --rule: rgba(19, 28, 25, 0.14);
+  --rule-soft: rgba(19, 28, 25, 0.07);
+  --rule-ink: rgba(236, 232, 224, 0.16);
+  --rule-ink-soft: rgba(236, 232, 224, 0.08);
 
-  /* Accent Colors */
-  --accent-bronze: #a89880;
-  --accent-cream: #182b2f;
-  --accent-sand: #182b2f;
-  --accent-copper: #8a7e68;
+  /* --- Accent — muted brass, used sparingly and functionally --------- */
+  --brass: #6f592f;
+  --brass-on-ink: #b99a66;
 
-  /* Neutral Tones */
-  --neutral-50: #f0ebe0;
-  --neutral-100: #e7e0ce;
-  --neutral-200: #d4cdb8;
-  --neutral-300: #c4bda8;
-  --neutral-400: #a89880;
-  --neutral-500: #8a7e68;
-  --neutral-600: #182b2f;
-  --neutral-700: #182b2f;
-  --neutral-800: #0f1513;
-  --neutral-900: #0f1513;
+  /* --- Rhythm -------------------------------------------------------- */
+  --page-max: 1320px;
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --section-y: clamp(5.5rem, 12vw, 11rem);
 
-  /* Gradients */
-  --gradient-gold: linear-gradient(135deg, #f0ebe0 0%, #e7e0ce 50%, #d4cdb8 100%);
-  --gradient-dark: linear-gradient(135deg, #0f1513 0%, #182b2f 100%);
-  --gradient-bronze: linear-gradient(135deg, #a89880 0%, #8a7e68 100%);
-
-  /* Shadows */
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
-  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
-  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.24);
-  --shadow-gold: 0 8px 32px rgba(231, 224, 206, 0.15);
+  /* --- Motion -------------------------------------------------------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 420ms;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary: var(--primary);
-  --color-primary-light: var(--primary-light);
-  --color-primary-dark: var(--primary-dark);
-  --color-secondary: var(--secondary);
-  --color-secondary-light: var(--secondary-light);
-  --color-secondary-dark: var(--secondary-dark);
-  --color-secondary-accent: var(--secondary-accent);
-  --color-accent-bronze: var(--accent-bronze);
-  --color-accent-cream: var(--accent-cream);
-  --color-accent-sand: var(--accent-sand);
-  --color-accent-copper: var(--accent-copper);
-  --color-neutral-50: var(--neutral-50);
-  --color-neutral-100: var(--neutral-100);
-  --color-neutral-200: var(--neutral-200);
-  --color-neutral-300: var(--neutral-300);
-  --color-neutral-400: var(--neutral-400);
-  --color-neutral-500: var(--neutral-500);
-  --color-neutral-600: var(--neutral-600);
-  --color-neutral-700: var(--neutral-700);
-  --color-neutral-800: var(--neutral-800);
-  --color-neutral-900: var(--neutral-900);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-arabic: var(--font-arabic);
+  --color-canvas: var(--canvas);
+  --color-sand: var(--sand);
+  --color-clay: var(--clay);
+  --color-ink: var(--ink);
+
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-faint: var(--fg-faint);
+  --color-on-ink: var(--on-ink);
+  --color-on-ink-muted: var(--on-ink-muted);
+  --color-on-ink-faint: var(--on-ink-faint);
+
+  --color-rule: var(--rule);
+  --color-rule-soft: var(--rule-soft);
+  --color-rule-ink: var(--rule-ink);
+  --color-rule-ink-soft: var(--rule-ink-soft);
+
+  --color-brass: var(--brass);
+  --color-brass-on-ink: var(--brass-on-ink);
+
+  --font-display: var(--font-reem-kufi), "Noto Kufi Arabic", serif;
+  --font-sans: var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), "Times New Roman", serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0f1513;
-    --foreground: #e7e0ce;
-    --accent-cream: #182b2f;
-    --accent-sand: #182b2f;
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    /* `clip`, not `hidden`: `hidden` turns the root into a scroll container
+       and silently kills every `position: sticky` on the page. */
+    overflow-x: clip;
+    /* framer-motion's `useScroll` wants a non-static scroll container to
+       compute offsets against. Purely positional — nothing moves. */
+    position: relative;
+  }
+
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--fg);
+    font-family: var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.75;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--ink);
+    color: var(--canvas);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  /* Scrollbar — thin, monochrome, no glow */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--canvas);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--clay);
+    border: 3px solid var(--canvas);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--fg-faint);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--clay) var(--canvas);
   }
 }
 
-html {
-  scroll-behavior: smooth;
+/* ==========================================================================
+   Components — in the `components` layer so any Tailwind utility overrides
+   them without needing `!important`.
+   ========================================================================== */
+
+@layer components {
+  /* --- Typography --------------------------------------------------- */
+
+  .t-display {
+    font-family: var(--font-reem-kufi), serif;
+    font-weight: 600;
+    font-size: clamp(4.25rem, 13vw, 12rem);
+    line-height: 0.95;
+    letter-spacing: 0;
+  }
+
+  .t-h1 {
+    font-family: var(--font-reem-kufi), serif;
+    font-weight: 600;
+    font-size: clamp(2.5rem, 6.2vw, 5.25rem);
+    line-height: 1.08;
+  }
+
+  .t-h2 {
+    font-family: var(--font-reem-kufi), serif;
+    font-weight: 500;
+    font-size: clamp(1.875rem, 4.2vw, 3.5rem);
+    line-height: 1.18;
+  }
+
+  .t-h3 {
+    font-family: var(--font-reem-kufi), serif;
+    font-weight: 500;
+    font-size: clamp(1.25rem, 2.1vw, 1.75rem);
+    line-height: 1.35;
+  }
+
+  .t-lead {
+    font-size: clamp(1.0625rem, 1.5vw, 1.375rem);
+    line-height: 1.75;
+  }
+
+  .t-body {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .t-caption {
+    font-size: 0.8125rem;
+    line-height: 1.6;
+  }
+
+  /* Two-digit section indices. Grotesk, not the display serif: at this size
+     the serif's "1" collapses into a bare stem and reads as a rule. */
+  .t-index {
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Display figures — stat counters, the horizon year, the wordmark. */
+  .t-numeral {
+    font-family: var(--font-instrument-serif), serif;
+    font-weight: 400;
+    font-variant-numeric: lining-nums;
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+  }
+
+  /* Section label. Arabic is never tracked — it severs the joins. */
+  .eyebrow-ar {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0;
+  }
+
+  /* Tracking belongs to Latin runs only. */
+  .track-wide {
+    letter-spacing: 0.16em;
+  }
+
+  /* --- Layout ------------------------------------------------------- */
+
+  .shell {
+    width: 100%;
+    max-width: var(--page-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .section {
+    position: relative;
+    padding-block: var(--section-y);
+  }
+
+  /* Anchor jumps must clear the fixed header. */
+  section[id] {
+    scroll-margin-top: 72px;
+  }
+
+  /* Hairline column grid — the editorial scaffold, visible but quiet.
+     Suppressed below md, where twelve columns in a phone width read as noise. */
+  .grid-lines {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .grid-lines {
+      display: grid;
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      grid-template-columns: repeat(12, 1fr);
+      max-width: var(--page-max);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+  }
+  .grid-lines > span {
+    border-inline-start: 1px solid var(--rule-soft);
+  }
+  .grid-lines > span:first-child {
+    border-inline-start: 0;
+  }
+  .grid-lines--ink > span {
+    border-inline-start-color: var(--rule-ink-soft);
+  }
+
+  /* --- Interactive -------------------------------------------------- */
+
+  /* A rule that wipes in from the reading edge (RTL: right). */
+  .link-wipe {
+    position: relative;
+    display: inline-block;
+  }
+  .link-wipe::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -0.15em;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right center;
+    transition: transform var(--dur) var(--ease-out);
+  }
+  .link-wipe:hover::after,
+  .link-wipe:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  /* Fill-from-bottom button. No gradient, no shadow. */
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.9rem 1.75rem;
+    border-radius: 2px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1;
+    overflow: hidden;
+    isolation: isolate;
+    cursor: pointer;
+    transition:
+      color var(--dur) var(--ease-out),
+      border-color var(--dur) var(--ease-out);
+  }
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform var(--dur) var(--ease-out);
+  }
+  .btn:hover::before,
+  .btn:focus-visible::before {
+    transform: scaleY(1);
+  }
+
+  .btn-solid {
+    background: var(--ink);
+    color: var(--canvas);
+    border: 1px solid var(--ink);
+  }
+  .btn-solid::before {
+    background: var(--brass);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--fg);
+    border: 1px solid var(--rule);
+  }
+  .btn-ghost::before {
+    background: var(--ink);
+  }
+  .btn-ghost:hover,
+  .btn-ghost:focus-visible {
+    color: var(--canvas);
+    border-color: var(--ink);
+  }
+
+  .btn-on-ink {
+    background: transparent;
+    color: var(--on-ink);
+    border: 1px solid var(--rule-ink);
+  }
+  .btn-on-ink::before {
+    background: var(--on-ink);
+  }
+  .btn-on-ink:hover,
+  .btn-on-ink:focus-visible {
+    color: var(--ink);
+    border-color: var(--on-ink);
+  }
+
+  /* --- Media -------------------------------------------------------- */
+
+  /* Images are flat rectangles, never rounded cards. */
+  .frame {
+    position: relative;
+    overflow: hidden;
+    background: var(--clay);
+  }
+  .frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s var(--ease-out);
+  }
+  .frame-zoom:hover img {
+    transform: scale(1.04);
+  }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-arabic), var(--font-geist-sans), Arial, Helvetica,
-    sans-serif;
+/* ==========================================================================
+   Keyframes
+   ========================================================================== */
+
+@keyframes scroll-hint {
+  0% {
+    transform: translateY(-100%);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(100%);
+  }
 }
 
-/* Custom Scrollbar Styling */
-::-webkit-scrollbar {
-  width: 14px;
-}
+/* ==========================================================================
+   Reduced motion — strip the movement, keep the content
+   ========================================================================== */
 
-::-webkit-scrollbar-track {
-  background: var(--neutral-900);
-  border-left: 1px solid var(--neutral-800);
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, var(--secondary) 0%, var(--secondary-dark) 100%);
-  border-radius: 10px;
-  border: 3px solid var(--neutral-900);
-  box-shadow: inset 0 0 6px rgba(231, 224, 206, 0.2);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, var(--secondary-light) 0%, var(--secondary) 100%);
-  box-shadow: inset 0 0 8px rgba(231, 224, 206, 0.3);
-}
-
-/* Firefox Scrollbar */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: var(--secondary) var(--neutral-900);
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
